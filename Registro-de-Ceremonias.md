@@ -47,7 +47,7 @@
 - Fecha: 05/09
 - Participantes: Natalia Moroni
 - Agenda: Retrospective del Sprint 0
-- Resultados: Se asigna la tarea a Natalia Moroni
+- Resultados: [Retrospective 0 Idea Board](https://ideaboardz.com/for/Sprint1/4511405)
 
 ## Sprint 1 del 7/09 al 19/09
 **Crear su propio DER y Modelo relacional para documentar las tablas en la DB.**
