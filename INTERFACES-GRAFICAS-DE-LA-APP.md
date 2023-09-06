@@ -1,1 +1,1 @@
-![ DIseño de interfaces de usuario propuestas](https://drive.google.com/file/d/15HXC-6WzHaRpDezu0SSADCTtronRtCyC/view?usp=sharing)
+![ Diseño de interfaces de usuario propuestas](https://github.com/Aranthiel/TSWAD2022-ProyectoIntegrador2/blob/main/Imagenes%20README/Dise%C3%B1o-app-atacc.png)
