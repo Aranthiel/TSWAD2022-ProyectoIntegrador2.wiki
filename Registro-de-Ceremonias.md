@@ -49,7 +49,7 @@
 - Agenda: Retrospective del Sprint 0
 - Resultados: [Retrospective 0 Idea Board](https://metroretro.io/BOHYIQOQV3RL)
 
-## Sprint 1 del 7/09 al 19/09
+## Sprint 1 del 7/09 al 01/10
 **Crear su propio DER y Modelo relacional para documentar las tablas en la DB.**
 **Crear un Diagrama de Clases y Casos de Uso para facilitar el modelado en POO.**
 **Script SQL de la base de datos actualizada con las tablas nuevas.**
@@ -58,21 +58,51 @@
 ### Registro de Ceremonias
 
 #### Planning del Sprint 1
-- Fecha: [Fecha]
-- Participantes: [Lista de miembros del equipo]
-- Agenda: [Resumen de la agenda de la reunión de planificación]
-- Resultados: [Resumen de las decisiones y acuerdos tomados en la reunión de planificación]
+- Fecha: 07/09
+- Participantes: Natalia Moroni
+- Agenda: Definir las tareas a realizar durante este sprint
+- Resultados: Se asigna la tarea a Natalia Moroni
 
 #### Daily del Sprint 1
-- [Registro de las daily meetings aquí]
+- Fecha: 8/09
+- Participantes: Natalia Moroni
+- Agenda:  DER y Modelo relacional
+- Resultados: Se asigna la tarea a Natalia Moroni
+
+- Fecha: 12/09
+- Participantes: Natalia Moroni
+- Agenda: Definir Diagrama de Clases y Casos de Uso
+- Resultados: Se asigna la tarea a Natalia Moroni
+
+- Fecha: 15/09
+- Participantes: Natalia Moroni
+- Agenda: Crear Script sql y Planificar 3 casos de prueba para la app a desarrollar en el proyecto
+- Resultados: Se asigna la tarea a Natalia Moroni
+
+- Fecha: 18/09
+- Participantes: Natalia Moroni
+- Agenda: Crear proyecto Android Studio, Generar las Activities y definir la navegabilidad
+- Resultados: Se asigna la tarea a Natalia Moroni
+
+- Fecha: 01/10
+- Participantes: Natalia Moroni
+- Agenda: Hacer y subir video DEMO de navegabilidad
+- Resultados: Se asigna la tarea a Natalia Moroni
 
 #### Review del Sprint 1
-- [Registro de la revisión del Sprint aquí]
+- Fecha: 2/10
+- Participantes: Natalia Moroni
+- Agenda: Review del Sprint 1
+- Resultados: Se asigna la tarea a Natalia Moroni
+
 
 #### Retrospective del Sprint 1
-- [Registro de la retrospectiva del Sprint aquí]
+- Fecha: 05/09
+- Participantes: Natalia Moroni
+- Agenda: Retrospective del Sprint 1
+- Resultados: [Retrospective 1 Idea Board](https://metroretro.io/BOE4ZJB44008)
 
-## Sprint 2 del 21/08 al 3/10
+## Sprint 2 del 3/10 al 
 **Requerimientos del Incremento del producto:**
 **Funcionalidades completas (diseño y desarrollo integrado)**
 **CRUD básico funcional de producto y cliente.**
@@ -84,7 +114,10 @@
 ### Registro de Ceremonias
 
 #### Planning del Sprint 2
-- [Registro de la planificación del Sprint aquí]
+- Fecha: 09/10
+- Participantes: Natalia Moroni
+- Agenda: Definir las tareas a realizar durante este sprint
+- Resultados: Se asigna la tarea a Natalia Moroni
 
 #### Daily del Sprint 2
 - [Registro de las daily meetings aquí]
